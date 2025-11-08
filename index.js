@@ -5,8 +5,7 @@ const cors = require("cors");
 const app = express();
 const server = http.createServer(app); // Es Server ko Socket.io bhi use kr sakte hai aur http bhi
 const dotenv = require("dotenv");
-const Message = require("../backend/models/messageSchema");
-const path = require("path");
+
 
 
 
